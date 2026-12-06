@@ -1,0 +1,7 @@
+# Built binaries
+*.exe
+/blockchain_go
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
